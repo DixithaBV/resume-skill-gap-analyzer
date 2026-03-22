@@ -1,118 +1,56 @@
-\# 🎯 Resume Skill Gap Analyzer
+# Resume Skill Gap Analyzer
 
+An AI-powered web app that analyzes the skill gap between your resume and a job description. Get instant match scores, missing skills, and personalized learning recommendations.
 
+## Live Demo
 
-An AI-powered web app that analyzes the skill gap between your resume and a job description — giving instant match scores, missing skills, and personalized learning recommendations.
+Try it here: https://resume-skill-gap-analyzer--dixithabv123.replit.app
 
+## Features
 
+- Upload resume (TXT, PDF, DOC, DOCX)
+- Paste any job description
+- Instant match percentage score
+- See matched skills and missing skills
+- Personalized action plan on what to learn next
 
-\## 🌐 Live Demo
+## Tech Stack
 
-👉 \[Try it here](https://resume-skill-gap-analyzer--dixithabv123.replit.app)
+| Layer           | Technology            |
+| --------------- | --------------------- |
+| Backend         | Python, FastAPI       |
+| Frontend        | HTML, CSS, JavaScript |
+| Hosting         | Replit, Vercel        |
+| Version Control | GitHub                |
 
+## How to Run Locally
 
-
-\## ✨ Features
-
-\- 📄 Upload resume (TXT, PDF, DOC, DOCX)
-
-\- 💼 Paste any job description
-
-\- 📊 Instant match percentage score
-
-\- ✅ Matched skills shown in green
-
-\- ❌ Missing skills shown in red
-
-\- 💡 Bonus skills you have beyond requirements
-
-\- 🎯 Personalized action plan — what to learn next
-
-
-
-\## 🛠️ Tech Stack
-
-| Layer | Technology |
-
-|-------|-----------|
-
-| Backend | Python, FastAPI |
-
-| Frontend | HTML, CSS, JavaScript |
-
-| Hosting | Replit (full app), Vercel (frontend) |
-
-| Version Control | GitHub |
-
-
-
-\## 🚀 How to Run Locally
-
-```bash
-
-\# 1. Clone the repo
-
+Step 1 - Clone the repo:
 git clone https://github.com/DixithaBV/resume-skill-gap-analyzer.git
 
-cd resume-skill-gap-analyzer
+Step 2 - Activate virtual environment:
+venv\Scripts\activate
 
-
-
-\# 2. Activate virtual environment
-
-venv\\Scripts\\activate
-
-
-
-\# 3. Install dependencies
-
+Step 3 - Install dependencies:
 pip install -r requirements.txt
 
-
-
-\# 4. Run the server
-
+Step 4 - Run the server:
 python main.py
 
-
-
-\# 5. Open in browser
-
+Step 5 - Open in browser:
 http://localhost:8000/docs
 
-```
+## Project Structure
 
+main.py — FastAPI backend and API routes
+analyzer.py — Skill analysis logic
+extractor.py — Skill extraction from text
+scorer.py — Match percentage scoring
+requirements.txt — Python dependencies
+frontend/index.html — Frontend UI
 
+## Author
 
-\## 📁 Project Structure
-
-```
-
-resume-skill-gap-analyzer/
-
-├── main.py           # FastAPI backend \& API routes
-
-├── analyzer.py       # Skill analysis logic
-
-├── extractor.py      # Skill extraction from text
-
-├── scorer.py         # Match percentage scoring
-
-├── requirements.txt  # Python dependencies
-
-└── frontend/
-
-&#x20;   └── index.html    # Frontend UI
-
-```
-
-
-
-\## 👩‍💻 Author
-
-\*\*Dixitha BV\*\* — \[GitHub](https://github.com/DixithaBV)
-
-
-
+Dixitha BV
+GitHub: https://github.com/DixithaBV
 Built as part of CODSOFT Java Development Internship
-
