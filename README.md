@@ -2,17 +2,17 @@
 
 
 
-An AI-powered full-stack web application that analyzes the skill gap between a resume and a job description — giving instant match scores, missing skills, and personalized learning recommendations.
+An AI-powered web app that analyzes the skill gap between your resume and a job description — giving instant match scores, missing skills, and personalized learning recommendations.
 
 
 
 \## 🌐 Live Demo
 
-👉 \*\*\[Try it here](https://resume-skill-gap-analyzer--dixithabv123.replit.app)\*\*
+👉 \[Try it here](https://resume-skill-gap-analyzer--dixithabv123.replit.app)
 
 
 
-\## 📸 Features
+\## ✨ Features
 
 \- 📄 Upload resume (TXT, PDF, DOC, DOCX)
 
@@ -20,11 +20,11 @@ An AI-powered full-stack web application that analyzes the skill gap between a r
 
 \- 📊 Instant match percentage score
 
-\- ✅ See matched skills (green)
+\- ✅ Matched skills shown in green
 
-\- ❌ See missing skills (red)
+\- ❌ Missing skills shown in red
 
-\- 💡 Bonus skills you have beyond the requirements
+\- 💡 Bonus skills you have beyond requirements
 
 \- 🎯 Personalized action plan — what to learn next
 
@@ -50,7 +50,7 @@ An AI-powered full-stack web application that analyzes the skill gap between a r
 
 ```bash
 
-\# 1. Clone the repository
+\# 1. Clone the repo
 
 git clone https://github.com/DixithaBV/resume-skill-gap-analyzer.git
 
@@ -58,11 +58,9 @@ cd resume-skill-gap-analyzer
 
 
 
-\# 2. Create and activate virtual environment
+\# 2. Activate virtual environment
 
-python -m venv venv
-
-venv\\Scripts\\activate   # Windows
+venv\\Scripts\\activate
 
 
 
@@ -102,23 +100,11 @@ resume-skill-gap-analyzer/
 
 ├── requirements.txt  # Python dependencies
 
-├── frontend/
+└── frontend/
 
-│   └── index.html    # Frontend UI
+&#x20;   └── index.html    # Frontend UI
 
 ```
-
-
-
-\## 📬 API Endpoints
-
-| Method | Endpoint | Description |
-
-|--------|----------|-------------|
-
-| GET | `/` | Health check |
-
-| POST | `/analyze` | Analyze resume vs job description |
 
 
 
@@ -128,5 +114,5 @@ resume-skill-gap-analyzer/
 
 
 
-Built as part of CODSOFT Java Development Internship (Bonus Project)
+Built as part of CODSOFT Java Development Internship
 
